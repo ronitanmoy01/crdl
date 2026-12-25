@@ -19,7 +19,10 @@ classifiers = [
   "Operating System :: OS Independent",
 ]
 [project.urls]
-Homepage = "https://github.com/TanmoyTheBoT/crdl"
+Homepage = "https://github.com/ronitanmoy01/crdl"
+Source = "https://github.com/ronitanmoy01/crdl"
+Repository = "https://github.com/ronitanmoy01/crdl"
+Issues = "https://github.com/ronitanmoy01/crdl/issues"
 
 [project.scripts]
 crdl = "crdl.cli:main"

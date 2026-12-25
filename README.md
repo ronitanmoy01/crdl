@@ -103,7 +103,7 @@ Output Options:
 
 ## 👥 Contributors
 
-<a href="https://github.com/TanmoyTheBoT"><img src="https://github.com/TanmoyTheBoT.png" width="50" height="50" style="border-radius:50%" alt="TanmoyTheBoT"/></a>
+<a href="https://github.com/ronitanmoy01"><img src="https://github.com/ronitanmoy01.png" width="50" height="50" style="border-radius:50%" alt="ronitanmoy01"/></a>
 
 ## 📄 License
 
